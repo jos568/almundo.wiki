@@ -1,0 +1,2 @@
+# MODELS
+I use JPA as ORM models and only use two models for this application incomingcall model and employee model, both user for register the call in the system and persiste the state of both models.
