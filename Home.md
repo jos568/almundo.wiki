@@ -4,3 +4,6 @@ In order to make an asynchronius work with incoming calls, i decided to use a qu
 * [MODELS](https://github.com/jos568/almundo/wiki/MODELS)
 * [CLASSES](https://github.com/jos568/almundo/wiki/CLASSES)
 * [TECHNOLOGIES](https://github.com/jos568/almundo/wiki/TECHNOLOGIES)
+
+## ABOUT CALLS MANAGEMENT
+In first time the application assign to all employees all posible unassigned calls, if no employees are free, the applications shows a logger message that informs the call is not processed, all has the capability to inform if the call is a callback call, with a logger message please wait until our call, also both messagee can be improve with a better message system to send that messages to user in asynch way.
