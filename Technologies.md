@@ -10,6 +10,8 @@ Spring Data another project from spring framework, that is mean to be a new way 
 uartz is a richly featured, open source job scheduling library that can be integrated within virtually any Java application - from the smallest stand-alone application to the largest e-commerce system. Quartz can be used to create simple or complex schedules for executing tens, hundreds, or even tens-of-thousands of jobs; jobs whose tasks are defined as standard Java components that may execute virtually anything you may program them to do. The Quartz Scheduler includes many enterprise-class features, such as support for JTA transactions and clustering. 
 ### From (http://www.quartz-scheduler.org/)
 * ## Hibernate
+Is an object-relational mapping tool for the Java programming language. It provides a framework for mapping an object-oriented domain model to a relational database. Hibernate handles object-relational impedance mismatch problems by replacing direct, persistent database accesses with high-level object handling functions.
+### From (https://en.wikipedia.org/wiki/Hibernate_(framework))
 * ## JPA
 
 
