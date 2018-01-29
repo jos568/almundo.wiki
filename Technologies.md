@@ -1,0 +1,14 @@
+# TECHNOLOGIES USED
+
+In this page you encounter the list of technologies used to do this technichal test and a little resume about each technology
+
+* ## Spring Boot
+Spring boot is the next step of srping framework, that means the developer benefits from the latest technologies developed by spring team, because the majority of the components are already integrated with spring boot
+* ## Spring Data
+Spring Data another project from spring framework, that is mean to be a new way to make data access.
+* ## Quartz
+uartz is a richly featured, open source job scheduling library that can be integrated within virtually any Java application - from the smallest stand-alone application to the largest e-commerce system. Quartz can be used to create simple or complex schedules for executing tens, hundreds, or even tens-of-thousands of jobs; jobs whose tasks are defined as standard Java components that may execute virtually anything you may program them to do. The Quartz Scheduler includes many enterprise-class features, such as support for JTA transactions and clustering. ### From (http://www.quartz-scheduler.org/)
+* ## Hibernate
+* ## JPA
+
+
