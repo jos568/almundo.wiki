@@ -13,3 +13,6 @@ For test popoueses you can disable QUARTZ JOB, by changee the propertie quartz.e
 
 ## ENABLE SQL STATEMENTS IN CONSOLE
 In the application.properties file, locate in resource directory you can find the property spring.jpa.show-sql, you must this propertie to true in order to see sql statements.
+
+## SQL DATA FOR TEST
+In the roor of the git you find a folder called Scripts in this folder you have two scripts to make a basic test of the application in MYSQL
